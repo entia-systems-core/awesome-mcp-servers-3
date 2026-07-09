@@ -10,7 +10,6 @@ Servers using tools for browser control, automation, and extracting content from
 
 - [giannisalinetti/python-mcp-server](https://github.com/giannisalinetti/python-mcp-server): Facilitates Python code execution for web scraping tasks using an LLM, leveraging Podman for container management.
 - [mhazarabad/browser-use-mcp](https://github.com/mhazarabad/browser-use-mcp): Automates browser tasks using the Browser Use API, offering task management and monitoring capabilities.
-- [1999AZZAR/mcp-server-google-search](https://github.com/1999AZZAR/mcp-server-google-search): Facilitates Google Programmable Search Engine queries through a structured MCP server interface, enhancing integration with Claude Desktop.
 - [luminati-io/web-scraping-with-mcp](https://github.com/luminati-io/web-scraping-with-mcp): Connects Anthropic LLMs to external web scraping tools using Bright Data integration for real-world data extraction.
 - [magicp-mhl/newsnow](https://github.com/magicp-mhl/newsnow): Facilitates elegant real-time news reading with adaptive scraping and MCP server support for seamless integration.
 - [regenrek/deepwiki-mcp](https://github.com/regenrek/deepwiki-mcp): Fetches and converts Deepwiki content into Markdown for LLM consumption, ensuring domain safety and efficient crawling.
@@ -44,7 +43,6 @@ Servers using tools for browser control, automation, and extracting content from
 - [moonbirdai/puppeteer-plus-martech-mcp](https://github.com/moonbirdai/puppeteer-plus-martech-mcp): Enhances Puppeteer for digital marketing and SEO analysis, enabling AI assistants to audit and detect marketing technologies on websites.
 - [zueai/webdev-mcp](https://github.com/zueai/webdev-mcp): Provides web development tools for taking and listing screenshots via an MCP server.
 - [TheQtCompanyRnD/squish-mcp](https://github.com/TheQtCompanyRnD/squish-mcp): Facilitates AI-driven execution and analysis of Squish test scripts for automated GUI testing.
-- [devclarityai/ai-coding-tutorial](https://github.com/devclarityai/ai-coding-tutorial): A tutorial website for learning AI coding assistants, featuring integration with a BrowserTools MCP server for enhanced browser automation capabilities.
 - [johannesPettersson80/codesys-mcp-toolkit](https://github.com/johannesPettersson80/codesys-mcp-toolkit): Facilitates seamless automation of project management and code editing tasks in CODESYS environments through MCP client interactions.
 - [korwabs/playwright-record-mcp](https://github.com/korwabs/playwright-record-mcp): Enables LLMs to automate browser interactions with video recording using Playwright.
 - [crying-pizza/mcp-naver-tennis-reservation](https://github.com/crying-pizza/mcp-naver-tennis-reservation): Facilitates automated checking of available time slots at Yangjae Tennis Court via Naver Reservation using Claude integration.
@@ -76,7 +74,6 @@ Servers using tools for browser control, automation, and extracting content from
 - [GitDzreal93/uiautomator2-mcp](https://github.com/GitDzreal93/uiautomator2-mcp): Facilitates Android device automation through UIAutomator2, enabling control over device management, UI operations, and application management.
 - [mugoosse/sitemap-mcp-server](https://github.com/mugoosse/sitemap-mcp-server): Fetch, parse, and visualize website sitemaps to uncover hidden pages and analyze site structures efficiently.
 - [panxingfeng/mcp_server_searXNG](https://github.com/panxingfeng/mcp_server_searXNG): Facilitates privacy-friendly web searches using SearXNG with customizable search engines and categories.
-- [d4n5h/developer-tools-mcp](https://github.com/d4n5h/developer-tools-mcp): A versatile MCP server offering extensive browser automation and web development tools via Puppeteer, enabling seamless integration with Cursor IDE and other MCP clients.
 - [flyiu/mobiler-use](https://github.com/flyiu/mobiler-use): A Java-based mobile device control service leveraging Spring Boot and Appium, enabling REST API and MCP protocol interactions for Android devices.
 - [jatidevelopments/MCP-Puppeteer-Advanced-Cursor-...-](https://github.com/jatidevelopments/MCP-Puppeteer-Advanced-Cursor-...-): Facilitates advanced browser automation using Puppeteer, enabling LLMs to interact with web pages for tasks like navigation, screenshot capture, and JavaScript execution.
 - [dragons96/mcp-undetected-chromedriver](https://github.com/dragons96/mcp-undetected-chromedriver): A robust MCP service leveraging undetected-chromedriver to automate Chrome browser tasks while bypassing anti-bot detection.
